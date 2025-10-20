@@ -1,0 +1,502 @@
+[
+  {
+    "question": "What does GPU stand for?",
+    "options": ["General Processing Unit", "Graphics Processing Unit", "Graphical Performance Unit", "Global Processing Unit"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which company developed the Windows operating system?",
+    "options": ["Apple", "Google", "IBM", "Microsoft"],
+    "correctIndex": 3
+  },
+  {
+    "question": "What does HTTP stand for?",
+    "options": ["HyperText Transfer Protocol", "HighText Transfer Protocol", "HyperTool Transfer Protocol", "HyperText Transport Protocol"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which device is used to connect multiple networks together?",
+    "options": ["Router", "Switch", "Hub", "Modem"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What does IoT stand for?",
+    "options": ["Internet of Things", "Interface of Technology", "Integration of Tools", "Input Output Technology"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which tech company makes the iPhone?",
+    "options": ["Samsung", "Apple", "Google", "Huawei"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which programming language is best known for data science?",
+    "options": ["C", "Java", "Python", "PHP"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the main function of an operating system?",
+    "options": ["Run antivirus software", "Control hardware and manage software", "Design user interfaces", "Optimize graphics"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which company created the Android operating system?",
+    "options": ["Apple", "Google", "Microsoft", "IBM"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which of the following is NOT a programming language?",
+    "options": ["HTML", "Python", "Java", "C++"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which port is used for HTTPS traffic?",
+    "options": ["21", "80", "443", "8080"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the name of Apple's desktop operating system?",
+    "options": ["iOS", "macOS", "Windows", "Ubuntu"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which programming language runs in a web browser?",
+    "options": ["Python", "C#", "JavaScript", "Java"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is phishing?",
+    "options": ["A type of hardware failure", "A way to catch viruses online", "A cyber attack that tricks users into giving personal info", "A method of encrypting data"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which protocol is used to send emails?",
+    "options": ["FTP", "SMTP", "HTTP", "SSH"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which type of memory is volatile?",
+    "options": ["ROM", "SSD", "HDD", "RAM"],
+    "correctIndex": 3
+  },
+  {
+    "question": "What is the function of DNS in networking?",
+    "options": ["Assign IP addresses", "Store website files", "Convert domain names to IP addresses", "Protect against cyber attacks"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Who is known as the father of the computer?",
+    "options": ["Alan Turing", "Bill Gates", "Charles Babbage", "Steve Jobs"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of the following is a cloud computing platform?",
+    "options": ["Apache", "Azure", "Oracle", "SQL Server"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does SSD stand for in computer storage?",
+    "options": ["Standard Storage Device", "Solid State Drive", "Super Speed Drive", "Storage System Disk"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does URL stand for?",
+    "options": ["Universal Resource Link", "Uniform Resource Locator", "Universal Routing Language", "User Resource Locator"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which programming language is commonly used for artificial intelligence?",
+    "options": ["C#", "Python", "PHP", "Swift"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What year was the first iPhone released?",
+    "options": ["2005", "2006", "2007", "2008"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of the following is an open-source operating system?",
+    "options": ["Windows", "macOS", "Linux", "iOS"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which company manufactures the Snapdragon processor?",
+    "options": ["Intel", "AMD", "Qualcomm", "Samsung"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the main purpose of a firewall in computing?",
+    "options": ["Improve internet speed", "Block unauthorized access", "Boost processor speed", "Backup files"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does VR stand for in technology?",
+    "options": ["Virtual Reality", "Visual Rendering", "Video Resolution", "Verified Runtime"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which of the following is NOT a type of malware?",
+    "options": ["Trojan", "Worm", "Firewall", "Ransomware"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which company developed the Chrome browser?",
+    "options": ["Microsoft", "Apple", "Mozilla", "Google"],
+    "correctIndex": 3
+  },
+  {
+    "question": "What is Git primarily used for?",
+    "options": ["Managing emails", "Running web servers", "Version control", "Creating databases"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of these is a markup language?",
+    "options": ["Python", "HTML", "C++", "Ruby"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does LAN stand for?",
+    "options": ["Large Area Network", "Local Access Node", "Local Area Network", "Logical Access Network"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which port is typically used for FTP?",
+    "options": ["21", "25", "80", "110"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Who co-founded Microsoft with Bill Gates?",
+    "options": ["Steve Jobs", "Larry Page", "Paul Allen", "Mark Zuckerberg"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which company owns the Android operating system?",
+    "options": ["Samsung", "Google", "Microsoft", "Nokia"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the primary use of SQL?",
+    "options": ["Designing websites", "Creating operating systems", "Managing databases", "Writing games"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of the following is a JavaScript runtime built on Chrome's V8 engine?",
+    "options": ["Python", "Node.js", "Angular", "Java"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the name of the computer network that became the basis of the internet?",
+    "options": ["WorldNet", "IntraWeb", "NetCore", "ARPANET"],
+    "correctIndex": 3
+  },
+  {
+    "question": "What does BIOS stand for?",
+    "options": ["Basic Integrated Operating System", "Binary Input Output System", "Basic Input Output System", "Base Interface Output Software"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which company is known for the ThinkPad line of laptops?",
+    "options": ["HP", "Dell", "Lenovo", "Asus"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What does HTML stand for?",
+    "options": ["HyperText Markup Language", "HighText Machine Language", "Hyperloop Machine Language", "HyperTool Multi Language"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which language is primarily used for Android app development?",
+    "options": ["Swift", "Java", "Python", "Ruby"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the purpose of CSS in web development?",
+    "options": ["Structure the web page", "Define the logic", "Style the content", "Connect to databases"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which company developed the Python programming language?",
+    "options": ["Google", "Microsoft", "Python Software Foundation", "None of the above"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Which of these is a NoSQL database?",
+    "options": ["MySQL", "PostgreSQL", "MongoDB", "SQLite"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What does API stand for?",
+    "options": ["Application Programming Interface", "Advanced Programming Internet", "Applied Programming Integration", "Application Performance Indicator"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which of the following is a version control system?",
+    "options": ["Git", "Node.js", "Apache", "Docker"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What does JSON stand for?",
+    "options": ["JavaScript Oriented Notation", "Java Standard Output Name", "JavaScript Object Notation", "Joined Simple Object Notation"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which tag is used to create a hyperlink in HTML?",
+    "options": ["<link>", "<href>", "<a>", "<hyper>"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of the following is a front-end JavaScript framework?",
+    "options": ["Laravel", "Django", "React", "Flask"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What does RAM stand for?",
+    "options": ["Random Access Memory", "Read Access Memory", "Rapid Access Memory", "Real-time Access Module"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which language is used for styling web pages?",
+    "options": ["HTML", "jQuery", "CSS", "XML"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the default port for HTTP?",
+    "options": ["21", "80", "443", "3306"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which method is used to add an element at the end of an array in JavaScript?",
+    "options": ["add()", "push()", "append()", "insert()"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the output of 2 + '2' in JavaScript?",
+    "options": ["4", "22", "NaN", "Error"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which of these is a Python web framework?",
+    "options": ["Vue", "Flask", "Express", "Angular"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does DOM stand for?",
+    "options": ["Document Object Model", "Data Object Management", "Desktop Oriented Module", "Document Operation Method"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What symbol is used for comments in Python?",
+    "options": ["//", "<!-- -->", "#", "/* */"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which HTML tag is used to display an image?",
+    "options": ["<pic>", "<img>", "<image>", "<src>"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which company owns GitHub?",
+    "options": ["Google", "Apple", "Microsoft", "Amazon"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which company created the video game console PlayStation?",
+    "options": ["Nintendo", "Microsoft", "Sony", "Sega"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What does PDF stand for?",
+    "options": ["Portable Document Format", "Public Document File", "Printed Data File", "Page Display Format"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which protocol secures data transmission on the web?",
+    "options": ["HTTP", "SMTP", "FTP", "HTTPS"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Which of these is a JavaScript framework?",
+    "options": ["Django", "Laravel", "React", "Flask"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the smallest unit of data in a computer?",
+    "options": ["Bit", "Byte", "Word", "Nibble"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which command is used to list files in a Linux terminal?",
+    "options": ["list", "show", "ls", "dir"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of the following is a cloud storage service?",
+    "options": ["OneDrive", "Oracle", "Photoshop", "Norton"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What does SaaS stand for?",
+    "options": ["Software as a Service", "Storage as a Service", "Security and Software", "System as a Server"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which part of a computer is responsible for performing calculations?",
+    "options": ["RAM", "CPU", "Hard Drive", "GPU"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the most popular database language?",
+    "options": ["HTML", "C#", "SQL", "Python"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which type of software is Linux?",
+    "options": ["Commercial", "Closed-source", "Open-source", "Proprietary"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which programming paradigm does JavaScript follow?",
+    "options": ["Procedural", "Object-Oriented", "Functional", "All of the above"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Which keyboard key is often used to refresh a webpage?",
+    "options": ["F2", "F5", "Esc", "F1"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is the main function of a compiler?",
+    "options": ["Edit source code", "Run code", "Translate source code to machine code", "Debug the code"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of the following is an example of an input device?",
+    "options": ["Monitor", "Printer", "Mouse", "Speaker"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the maximum value of a byte?",
+    "options": ["255", "128", "1024", "512"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What does CLI stand for?",
+    "options": ["Code Level Interaction", "Command Line Interface", "Control Line Interface", "Command Logic Integration"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which programming language is known for its use in web development and runs on browsers?",
+    "options": ["Java", "Python", "C++", "JavaScript"],
+    "correctIndex": 3
+  },
+  {
+    "question": "Which one of these is a Linux distribution?",
+    "options": ["Windows 11", "macOS Monterey", "Ubuntu", "ChromeOS"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which command is used to create a new directory in a Unix/Linux terminal?",
+    "options": ["mkdir", "newdir", "mkfolder", "createdir"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which programming language was developed by Sun Microsystems?",
+    "options": ["Python", "Java", "Ruby", "C#"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is a MAC address used for?",
+    "options": ["Identifying a device on a network", "Encrypting emails", "Installing software", "Measuring internet speed"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which app is primarily used for video conferencing?",
+    "options": ["Slack", "Zoom", "Spotify", "Notion"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What is two-factor authentication (2FA)?",
+    "options": ["Using two devices at once", "Logging in from two accounts", "A security method using two forms of verification", "Encrypting twice"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which of the following is a file compression format?",
+    "options": [".exe", ".zip", ".iso", ".bat"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does HDMI stand for?",
+    "options": ["High Definition Media Interface", "Hyper Data Mode Input", "High Definition Machine Input", "Hybrid Digital Media Interface"],
+    "correctIndex": 0
+  },
+  {
+    "question": "What is the main purpose of an IP address?",
+    "options": ["Secure data", "Identify a device on a network", "Improve graphics", "Speed up RAM"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which company makes the Surface line of laptops and tablets?",
+    "options": ["Apple", "HP", "Microsoft", "Dell"],
+    "correctIndex": 2
+  },
+  {
+    "question": "Which file format is used for web page documents?",
+    "options": [".exe", ".html", ".pdf", ".docx"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does ASCII stand for?",
+    "options": ["American Standard Code for Information Interchange", "Advanced Script Code for Internet Integration", "Application Standard Code for Intelligent Input", "Array System Code for International Input"],
+    "correctIndex": 0
+  },
+  {
+    "question": "Which of the following is a popular text editor for coding?",
+    "options": ["Photoshop", "Visual Studio Code", "Excel", "PowerPoint"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does the 'ping' command test?",
+    "options": ["Storage space", "Download speed", "Network connectivity", "RAM usage"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is the main function of a modem?",
+    "options": ["Store files", "Connect to Wi-Fi", "Convert digital signals for transmission", "Print documents"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What does CAD stand for in technology?",
+    "options": ["Computer Automated Design", "Central Architecture Design", "Computer-Aided Design", "Calculated Automated Drawing"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What is a botnet?",
+    "options": ["A gaming server", "A type of malware that controls multiple computers", "A social media tool", "A backup service"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which of these file types is typically used for audio?",
+    "options": [".jpg", ".mp3", ".html", ".exe"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which is a feature of solid-state drives (SSD)?",
+    "options": ["Mechanical parts", "High latency", "Fast read/write speeds", "Use of floppy disks"],
+    "correctIndex": 2
+  },
+  {
+    "question": "What does the term 'responsive design' refer to?",
+    "options": ["Fast server response", "Design that works on all screen sizes", "Voice control features", "Keyboard shortcuts"],
+    "correctIndex": 1
+  },
+  {
+    "question": "Which software is used for spreadsheet creation?",
+    "options": ["Photoshop", "Excel", "Word", "Illustrator"],
+    "correctIndex": 1
+  },
+  {
+    "question": "What does VPN stand for?",
+    "options": ["Virtual Private Network", "Visual Private Node", "Verified Public Network", "Virtual Public Node"],
+    "correctIndex": 0
+  }
+]
