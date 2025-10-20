@@ -77,6 +77,6 @@ questions.json
 
 ## About Me
 ### Stephen Tosisiye Akande
-📧 Email: tosisiyesteve@gmail.com
-🔗 LinkedIn: www.linkedin.com/in/stephen-akande-tos
-🔗 GitHub: github.com/dynasteve
+- 📧 Email: tosisiyesteve@gmail.com
+- 🔗 LinkedIn: www.linkedin.com/in/stephen-akande-tos
+- 🔗 GitHub: www.github.com/dynasteve
